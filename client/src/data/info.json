@@ -1,0 +1,25 @@
+{
+    "phone_number": "+370 673 33141",
+    "email": "tvenkinio5@gmail.com",
+    "address": {
+        "city": "Šiauliai",
+        "street": "Tilžės g. 134,"
+    },
+    "working_hours": {
+        "mondayToFriday": [
+            "Pirmadienis - Penktadienis",
+            "08:00 - 19:00"
+        ],
+        "saturday": [
+            "Šeštadienis",
+            "08:00 - 17:00"
+        ],
+        "sunday": [
+            "Sekmadienis",
+            "Nedirbame"
+        ]
+    },
+    "facebook_url": "https://www.facebook.com/profile.php?id=100063705167945",
+    "reviews_url": "https://www.google.com/maps/place/Prie+saules,+grozio+centras/@55.9297546,23.3099465,17z/data=!4m8!3m7!1s0x46e5e31d2465e253:0xea7d7c7ed570cd43!8m2!3d55.9297516!4d23.3125214!9m1!1b1!16s%2Fg%2F1tvt90nb?entry=ttu&g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D",
+    "copyright": "Grožio centras „Prie Saulės“. Visos teisės saugomos."
+}

@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+    --font-primary: "Unica One", serif;
+    --font-secondary: "Lato", sans-serif;
+    --color-soft-yellow: #FCF6A1;
+    --color-deep-red: #ab001d;
+    --color-pure-white: #FAFFFF;
+}
+
+@layer base {
+
+    html {
+        @apply scroll-smooth
+    }
+
+    button, a {
+        @apply select-none cursor-pointer
+    }
+}
