@@ -1,9 +1,61 @@
 {
+    "header_links": [
+        [
+            "#apie",
+            "Apie mus"
+        ],
+        [
+            "#paslaugos",
+            "Paslaugos"
+        ],
+        [
+            "#atsiliepimai",
+            "Atsiliepimai"
+        ],
+        [
+            "#kontaktai",
+            "Kontaktai"
+        ]
+    ],
     "hero_desc": "Profesionalios plaukų priežiūros ir grožio paslaugos jūsų kasdieniam įvaizdžiui",
-    "about_desc": "Kiekviena diena yra gera proga pasirūpinti savimi ir paeksperimentuoti su savo įvaizdžiu. Padedame jums jaustis užtikrintai, pabrėžti tai, kas geriausia, ir tiesiog atsipalaiduoti jaukaus vizito metu.",
-    "about_since": "Kuriame grožį nuo 2017 m. gegužės 10 d.",
-    "services_desc": "Atraskite viską, ko reikia jūsų grožiui ir gerai pašsavijai vienoje vietoje. Dėl tikslių kainų ir laisvų laikų tiesiog parašykite arba paskambinkite mums.",
-    "reviews_desc": "Geriausias įvertinimas mums ir jūsų šypsenos. Štai ką apie mus sako klientai.",
+    "video_desc": "Jauki ir moderni erdvė, sukurta jūsų poilsiui bei grožiui",
+    "about_desc": "Užeikite pasigražinti ir pailsėti. Padedame atnaujinti įvaizdį ir pasirūpiname, kad laikas pas mus praeitų smagiai bei lengvai.",
+    "about_cards": [
+        {
+            "title": "PATIRTIS IR KOKYBĖ",
+            "description": "Dirbame kruopščiai ir naudojame tik geras, patikrintas priemones."
+        },
+        {
+            "title": "DĖMESYS KLIENTUI",
+            "description": "Išklausome, ko norite, ir pasiūlome tai, kas tinka būtent jums."
+        },
+        {
+            "title": "KVALIFIKUOTI MEISTRAI",
+            "description": "Mūsų komanda nuolat mokosi ir seka naujas tendencijas."
+        }
+    ],
+    "services_desc": "Atraskite naujausius pasiūlymus bei dovanų kuponus mūsų salonui ir užsisakykite juos internetu.",
+    "reviews_desc": "Kiekviena šypsena ir laimingas klientas įkvepia mus tobulėti. Štai keli atsiliepimai apie mūsų paslaugas.",
+    "reviews": [
+        {
+            "quote": "Turėjau veido valymo procedūrą šiame salone. Meistrė buvo labai mandagi ir maloni, papasakojo viską išsamiai apie tai,kokias procedūras atliks. Aplinka labai jauki ir rami. Esu labai patenkinta! Rekomenduoju!",
+            "author": "Greta K.",
+            "rating": 5,
+            "avatar": "profile1"
+        },
+        {
+            "quote": "Vakar turėjau nuostabų viso kūno masažą su specialistė Raminta! Labai senai taip nebuvau atsipalaidavusi! Viskas buvo labai puiku tiek bendravimas tiek aptarnavimas!! Ačiū labai! Būtinai apsilankysiu dar!",
+            "author": "Rolanda K.",
+            "rating": 5,
+            "avatar": "profile2"
+        },
+        {
+            "quote": "Labai malonus aptarnavimas. Personalas labai kvalifikuotas ir įsiklauso į klientų pageidavimus.",
+            "author": "Leopoldas J.",
+            "rating": 5,
+            "avatar": "profile3"
+        }
+    ],
     "contact_desc": "Turite klausimų ar norite užsiregistruoti? Susisiekite telefonu, el. paštu arba tiesiog užsukite pas mus.",
-    "footer_desc": "Grožio, plaukų priežiūros ir SPA paslaugos Šiauliuose."
+    "copyright": "Grožio centras „Prie Saulės“. Visos teisės saugomos."
 }

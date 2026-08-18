@@ -1,0 +1,102 @@
+{
+    "services": [
+        {
+            "title": "PRABANGI VEIDO PROCEDŪRA SU MASAŽU",
+            "duration": "1 val. 30 min.",
+            "price": "€35,00",
+            "originalPrice": "€57,00",
+            "link": "https://www.dovanusala.lt/lt/14730-prabangi-veido-procedura-su-masazu-grozio-salone-prie-saules-siauliuose.html"
+        },
+        {
+            "title": "MASAŽŲ KOMPLEKSAS „GINTARO ENERGIJA“",
+            "duration": "1 val.",
+            "price": "€34,00",
+            "originalPrice": "€45,00",
+            "link": "https://www.dovanusala.lt/lt/14728-masazu-kompleksas-gintaro-energija-grozio-salone-prie-saules-siauliuose.html"
+        },
+        {
+            "title": "VEIDO PROCEDŪRŲ KOMPLEKSAS ŠVYTIANČIAI ODAI",
+            "duration": "1 val.",
+            "price": "€38,00",
+            "originalPrice": "€86,00",
+            "link": "https://www.dovanusala.lt/lt/14736-veido-proceduru-kompleksas-svytinciai-odai-grozio-salone-prie-saules-siauliuose.html"
+        },
+        {
+            "title": "AROMATERAPINIS VISO KŪNO MASAŽAS",
+            "duration": "1 val.",
+            "price": "€34,00",
+            "originalPrice": "€45,00",
+            "link": "https://www.dovanusala.lt/lt/14731-aromaterapinis-viso-kuno-masazas-grozio-salone-prie-saules-siauliuose.html"
+        },
+        {
+            "title": "AUSKARŲ VĖRIMAS",
+            "duration": "15 min.",
+            "price": "Nuo €20,00",
+            "originalPrice": "€26,00",
+            "link": "https://www.dovanusala.lt/lt/14732-auskaru-verimas-grozio-salone-prie-saules-siauliuose.html"
+        },
+        {
+            "title": "SPA RITUALAS „MOTERS ŠVELNUMAS“",
+            "duration": "1 val. 30 min.",
+            "price": "€42,00",
+            "originalPrice": "€59,00",
+            "link": "https://www.dovanusala.lt/lt/23587-spa-ritualas-moters-svelnumas-grozio-salone-prie-saules-siauliuose.html"
+        },
+        {
+            "title": "4 RANKŲ MASAŽAS",
+            "duration": "1 val.",
+            "price": "€58,00",
+            "originalPrice": "€95,00",
+            "link": "https://www.dovanusala.lt/lt/26045-4-ranku-masazas-grozio-salone-prie-saules-siauliuose.html"
+        },
+        {
+            "title": "ANTISTRESINIS MASAŽŲ KOMPLEKSAS VYRAMS",
+            "duration": "1 val.",
+            "price": "€34,00",
+            "originalPrice": "€45,00",
+            "link": "https://www.dovanusala.lt/lt/17039-antistresinis-masazu-kompleksas-vyrams-salone-prie-saules-siauliuose.html"
+        },
+        {
+            "title": "VEIDO PROCEDŪRA IR VEIDO MASAŽAS",
+            "duration": "35 min.",
+            "price": "€20,00",
+            "originalPrice": "€33,00",
+            "link": "https://www.dovanusala.lt/lt/14729-veido-procedura-ir-veido-masazas-grozio-salone-prie-saules-siauliuose.html"
+        },
+        {
+            "title": "VISO KŪNO MASAŽAS SU ŠVEITIMU + DOVANA",
+            "duration": "2 val.",
+            "price": "€56,00",
+            "originalPrice": "€65,00",
+            "link": "https://www.dovanusala.lt/lt/21819-viso-kuno-masazas-su-sveitimu-dovana-siauliuose.html"
+        },
+        {
+            "title": "SPORTINIS VISO KŪNO MASAŽAS",
+            "duration": "1 val.",
+            "price": "€59,00",
+            "originalPrice": "€95,00",
+            "link": "https://www.dovanusala.lt/lt/26046-sportinis-viso-kuno-masazas-grozio-salone-prie-saules-siauliuose.html"
+        },
+        {
+            "title": "MASAŽO SALONO „PRIE SAULĖS“ DOVANŲ ČEKIS",
+            "duration": "Priklauso nuo paslaugų",
+            "price": "Nuo €15 iki €500",
+            "originalPrice": "",
+            "link": "https://www.dovanusala.lt/lt/19104-masazo-salono-prie-saules-dovanu-cekis-siauliuose.html"
+        },
+        {
+            "title": "DRĖKINANTI VEIDO PROCEDŪRA",
+            "duration": "1 val.",
+            "price": "€29,00",
+            "originalPrice": "€39,00",
+            "link": "https://www.dovanusala.lt/lt/23588-drekinanti-veido-procedura-grozio-salone-prie-saules-siauliuose.html"
+        },
+        {
+            "title": "FRAKCINĖ MEZOTERAPIJA + DOVANA",
+            "duration": "1 val. 15 min.",
+            "price": "89,00 €",
+            "originalPrice": "€235,00",
+            "link": "https://www.dovanusala.lt/lt/26044-frakcine-mikroadatine-mezoterapija-dovana-grozio-salone-prie-saules-siauliuose.html"
+        }
+    ]
+}

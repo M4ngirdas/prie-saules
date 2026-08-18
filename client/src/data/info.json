@@ -3,7 +3,7 @@
     "email": "tvenkinio5@gmail.com",
     "address": {
         "city": "Šiauliai",
-        "street": "Tilžės g. 134,"
+        "street": "Tilžės g. 134"
     },
     "working_hours": {
         "mondayToFriday": [
@@ -20,6 +20,7 @@
         ]
     },
     "facebook_url": "https://www.facebook.com/profile.php?id=100063705167945",
-    "reviews_url": "https://www.google.com/maps/place/Prie+saules,+grozio+centras/@55.9297546,23.3099465,17z/data=!4m8!3m7!1s0x46e5e31d2465e253:0xea7d7c7ed570cd43!8m2!3d55.9297516!4d23.3125214!9m1!1b1!16s%2Fg%2F1tvt90nb?entry=ttu&g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D",
-    "copyright": "Grožio centras „Prie Saulės“. Visos teisės saugomos."
+    "google_maps_url": "https://www.google.com/maps?cid=16896798261152632131&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF&hl=en&gl=LT",
+    "dovanusala_url": "https://www.dovanusala.lt/lt/s/2956-prie-saules",
+    "reviews_url": "https://www.google.com/maps/place/Prie+saules,+grozio+centras/@55.9297546,23.3099465,17z/data=!4m8!3m7!1s0x46e5e31d2465e253:0xea7d7c7ed570cd43!8m2!3d55.9297516!4d23.3125214!9m1!1b1!16s%2Fg%2F1tvt90nb?entry=ttu&g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D"
 }

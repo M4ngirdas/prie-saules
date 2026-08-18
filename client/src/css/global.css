@@ -2,7 +2,7 @@
 
 @theme {
     --font-primary: "Unica One", serif;
-    --font-secondary: "Lato", sans-serif;
+    --font-secondary: "Nunito Sans", sans-serif;
     --color-soft-yellow: #FCF6A1;
     --color-deep-red: #ab001d;
     --color-pure-white: #FAFFFF;
@@ -11,10 +11,10 @@
 @layer base {
 
     html {
-        @apply scroll-smooth
+        @apply scroll-smooth;
     }
 
     button, a {
-        @apply select-none cursor-pointer
+        @apply select-none cursor-pointer;
     }
 }
