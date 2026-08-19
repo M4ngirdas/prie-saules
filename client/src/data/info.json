@@ -6,18 +6,9 @@
         "street": "Tilžės g. 134"
     },
     "working_hours": {
-        "mondayToFriday": [
-            "Pirmadienis - Penktadienis",
-            "08:00 - 19:00"
-        ],
-        "saturday": [
-            "Šeštadienis",
-            "08:00 - 17:00"
-        ],
-        "sunday": [
-            "Sekmadienis",
-            "Nedirbame"
-        ]
+        "Pirmadienis - Penktadienis": "08:00 - 19:00",
+        "Šeštadienis": "08:00 - 17:00",
+        "Sekmadienis": "Nedirbame"
     },
     "facebook_url": "https://www.facebook.com/profile.php?id=100063705167945",
     "google_maps_url": "https://www.google.com/maps?cid=16896798261152632131&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF&hl=en&gl=LT",

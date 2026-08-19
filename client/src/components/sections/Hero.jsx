@@ -7,7 +7,7 @@ import hero3 from "../../assets/images/hero_3.jpg"
 
 export default function Hero() {
     return (
-        <section id="pradzia" className="flex items-center justify-center min-h-screen w-full overflow-hidden px-6 lg:px-8 py-45 bg-soft-yellow">
+        <section id="pradzia" className="flex items-center justify-center min-h-screen w-full overflow-hidden px-6 lg:px-8 py-40 bg-soft-yellow">
             <div className="flex flex-col lg:flex-row items-center justify-between w-full max-w-7xl mx-auto gap-12 lg:gap-8 my-auto">
                 <motion.div
                     className="flex flex-col justify-center items-start w-full lg:w-[45%] text-left"
@@ -15,7 +15,7 @@ export default function Hero() {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.4 }}
                 >
-                    <h1 className="uppercase mb-6 font-primary text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold leading-[105%] text-deep-red">
+                    <h1 className="uppercase mb-3 sm:mb-5 font-primary text-6xl sm:text-7xl lg:text-8xl font-bold leading-[1.05] text-deep-red">
                         Atraskite <br /> savo tikrajį <br /> grožį pas mus
                     </h1>
 
@@ -25,13 +25,13 @@ export default function Hero() {
 
                     <nav className="flex flex-col sm:flex-row gap-5 w-full sm:w-auto">
                         <a
-                            href="#services"
+                            href="#paslaugos"
                             className="inline-flex items-center justify-center px-8 py-3 font-secondary text-base font-bold uppercase tracking-widest text-center border-2 rounded-sm transition-all duration-300 border-deep-red bg-deep-red text-pure-white hover:bg-pure-white hover:text-deep-red hover:shadow-[8px_8px_0_0_#B51311]"
                         >
                             Paslaugos
                         </a>
                         <a
-                            href="#contact"
+                            href="#kontaktai"
                             className="inline-flex items-center justify-center px-8 py-3 font-secondary text-base font-bold uppercase tracking-widest text-center border-2 rounded-sm transition-all duration-300 border-deep-red bg-transparent text-deep-red hover:bg-pure-white hover:text-deep-red hover:shadow-[8px_8px_0_0_#B51311]"
                         >
                             Kontaktai

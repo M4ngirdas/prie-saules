@@ -10,12 +10,7 @@ export default function Header() {
 
     return (
         <header className="fixed top-0 w-full z-50">
-            {isOpen ? (
-                <div
-                    onClick={closeMenu}
-                    className="fixed inset-0 z-40 transition-opacity md:hidden bg-black/45"
-                />
-            ) : null}
+            <div onClick={closeMenu} className={`${isOpen ? "opacity-100" : "opacity-0 pointer-events-none"} fixed inset-0 z-40 transition-opacity md:hidden bg-black/45`} />
             <div className="relative z-50 px-5 py-4 sm:px-8 bg-deep-red text-pure-white">
                 <div className="flex items-center justify-between gap-6 mx-auto max-w-7xl">
                     <a href="#pradzia" onClick={closeMenu} className="flex items-center">
@@ -52,10 +47,10 @@ export default function Header() {
                 <div className={`grid transition-[grid-template-rows] duration-300 ease-in-out md:hidden ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}>
                     <div className="overflow-hidden">
                         <nav className="mx-auto mt-4 pt-4 max-w-7xl border-t border-pure-white/15" aria-label="Mobilioji navigacija">
-                            <ul className="flex flex-col gap-4 font-secondary text-sm font-bold uppercase tracking-[0.12em]">
+                            <ul className="flex flex-col gap-6 py-2 font-secondary text-sm font-bold uppercase tracking-[0.12em]">
                                 {texts.header_links.map(([href, label]) => (
                                     <li key={href}>
-                                        <a href={href} onClick={closeMenu} className="block transition-colors hover:text-soft-yellow">
+                                        <a href={href} onClick={closeMenu} className="block w-fit transition-colors hover:text-soft-yellow py-1">
                                             {label}
                                         </a>
                                     </li>

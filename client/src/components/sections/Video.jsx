@@ -30,7 +30,7 @@ export default function Video() {
     }, [])
 
     return (
-        <section className="px-4 py-8 sm:px-6 sm:py-12 md:px-8 md:py-16 bg-soft-yellow">
+        <section className="flex items-center justify-center min-h-screen w-full overflow-hidden px-6 lg:px-8 py-40 bg-soft-yellow">
             <motion.div
                 className="mx-auto max-w-7xl rounded-sm border-2 p-4 sm:p-6 md:p-8 border-deep-red bg-pure-white shadow-[6px_6px_0_0_#B51311] sm:shadow-[8px_8px_0_0_#B51311] md:shadow-[10px_10px_0_0_#B51311]"
                 initial={{ opacity: 0, scale: 0.95, rotate: -1 }}

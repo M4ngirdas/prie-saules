@@ -8,7 +8,7 @@ export default function Contact() {
     const hours = Object.entries(info.working_hours)
 
     return (
-        <section id="kontaktai" className="flex items-center min-h-screen w-full overflow-hidden px-4 sm:px-6 lg:px-[8%] py-12 sm:py-20 md:py-28 lg:py-32 scroll-mt-24 sm:scroll-mt-20 md:scroll-mt-16 lg:scroll-mt-15">
+        <section id="kontaktai" className="flex items-center justify-center min-h-screen w-full overflow-hidden px-6 lg:px-8 py-40 bg-soft-yellow">
             <div className="flex flex-col justify-center w-full max-w-7xl mx-auto">
                 <div className="mb-8 sm:mb-14 md:mb-18 lg:mb-20 max-w-3xl">
                     <div className="overflow-hidden">
